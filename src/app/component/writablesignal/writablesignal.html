@@ -1,0 +1,15 @@
+<p>writablesignal works!</p>
+<p>{{myFullName()}}</p>
+<button class="btn btn-primary btn-sm" (click)="onChangeFullName()">change fullname</button>
+<hr>
+<div class="card m-4">
+    <div class="card-header">
+        <h4 class="text-success text-center">Counter</h4>
+    </div>
+    <div class="card-body d-flex justify-content-between">
+        <button class="btn btn-success btn-sm" (click)="onDecrement()">Decrement</button>
+        <h5>Counter - {{myCounter()}}</h5>
+        <h5>Total - {{myTotal()}}</h5>
+        <button class="btn btn-success btn-sm" (click)="onIncrement()">Increment</button>
+    </div>
+</div>
