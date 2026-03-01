@@ -1,0 +1,73 @@
+<div class="container my-4">
+    <div class="row">
+        <div class="col-sm-4">
+            <div class="card">
+                <div class="card-header">
+                    <h4 class="text-success">Normal Signal Value</h4>
+                </div>
+                <div class="card-body">
+                    <li class="list-group-item">FullName : {{fullname()}}</li>
+                    <li class="list-group-item">Age : {{age()}}</li>
+                    <li class="list-group-item">isActive : {{isActive()}}</li>
+                </div>
+            </div>
+        </div>
+        <div class="col-sm-4">
+            <div class="card">
+                <div class="card-header">
+                    <h4 class="text-primary">Object of Student</h4>
+                </div>
+                <div class="card-body">
+                    <ul class="list-group">
+                        <li class="list-group-item">FirstName : {{myStudent().firstname}}</li>
+                        <li class="list-group-item">LastName : {{myStudent().lastname}}</li>
+                        <li class="list-group-item">Age : {{myStudent().age}}</li>
+                        <li class="list-group-item">Branch : {{myStudent().branch}}</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="col-sm-4">
+            <div class="card">
+                <div class="card-header">
+                    <h4 class="text-info">Array with PassageName</h4>
+                </div>
+                <div class="card-body">
+                    <ul class="list-group">
+                        @for (passagename of myPassagename(); track $index) {
+                        <li class="list-group-item">{{passagename}}</li>
+                        }
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="col-sm-4">
+            <div class="card">
+                <div class="card-header">
+                    <h4 class="text-secondary">Array Of Object</h4>
+                </div>
+                <div class="card-body text-center">
+                    <ul class="list-group">
+                        @for (users of myUserList(); track $index) {
+                            <li class="list-group-item">{{users.firstname}} -{{users.lastname}} - {{users.age}}</li>
+                        }
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="col-sm-4">
+            <div class="card">
+                <div class="card-header">
+                    <h4 class="text-danger">array of object inside other objec</h4>
+                </div>
+                <div class="card-body">
+                    <ul class="list-group">
+                        @for (patient of patientName(); track $index) {
+                            <li class="list-group-item">{{patient.patientDetails.firstName}} - {{patient.patientDetails.lastName}} - {{patient.patientDetails.age}} -<b class="text-success"> {{patient.patientDetails.disease}}</b></li>
+                        }
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
